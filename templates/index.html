@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 20px;
+    }
+    nav a {
+      margin: 10px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Simple Website</h1>
+    <nav>
+      <a href="{{url_for('index')}}">Home</a>
+      <a href="{{url_for('about')}}">About</a>
+      <a href="{{url_for('contact')}}">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Hello There 👋</h2>
+    <p>This is the home page of a simple 3-page HTML and CSS website.</p>
+  </section>
+</body>
+</html>

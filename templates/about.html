@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e3f2fd;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #0288d1;
+      color: white;
+      padding: 20px;
+    }
+    nav a {
+      margin: 10px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>About Us</h1>
+    <nav>
+      <a href="{{url_for('index')}}">Home</a>
+      <a href="{{url_for('about')}}">About</a>
+      <a href="{{url_for('contact')}}">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Who We Are</h2>
+    <p>We are a small team passionate about building clean and simple web designs!</p>
+  </section>
+</body>
+</html>
